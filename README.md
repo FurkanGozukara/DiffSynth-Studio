@@ -1,3 +1,70 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# DiffSynth Studio for Wan 2.1: Faster LoRA Loading With Less RAM
+
+**The ModelScope DiffSynth Studio engine with SECourses changes from March 2025 that load LoRAs for the Wan 2.1 video model much faster and with less system RAM.**
+
+<a href="https://www.patreon.com/posts/123105403"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Wan 2.1 Gradio App: 1-Click Install, 4 GB VRAM, T2V, I2V &amp; V2V"></a>
+<a href="https://furkangozukara.com/apps/wan-2-1-gradio-app-1-click-install-4-gb-vram-t2v-i2v-v2v/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=hnAhveNy-8s"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Wan 2.1 Gradio App: 1-Click Install, 4 GB VRAM, T2V, I2V & V2V](https://www.patreon.com/posts/123105403)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [modelscope/DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio)
+
+DiffSynth Studio by ModelScope is a diffusion engine that runs many open image and video models, among them Wan 2.1, StepVideo and HunyuanVideo.
+
+SECourses rewrote the LoRA loader in this copy (`diffsynth/models/lora.py`) in March 2025, first to lower the RAM use with Wan 2.1 and then to speed it up. The SECourses Wan 2.1 app is built on DiffSynth Studio and its installer downloads our current version of the engine by itself.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=hnAhveNy-8s"><img src="https://img.youtube.com/vi/hnAhveNy-8s/maxresdefault.jpg" width="100%" alt="Wan 2.1 AI Video Model: Ultimate Step-by-Step Tutorial for Windows &amp; Affordable Private Cloud Setup"></a><br><a href="https://www.youtube.com/watch?v=hnAhveNy-8s"><b>Wan 2.1 AI Video Model: Ultimate Step-by-Step Tutorial for Windows &amp; Affordable Private Cloud Setup</b></a><br><a href="https://furkangozukara.com/videos/wan-2-1-ai-video-model-ultimate-step-by-step-tutorial-for-windows/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ueMrzmbdWBg"><img src="https://img.youtube.com/vi/ueMrzmbdWBg/maxresdefault.jpg" width="100%" alt="Wan 2.1 Gets LoRA Support: The Squish Effect and New Features in Our Local App"></a><br><a href="https://www.youtube.com/watch?v=ueMrzmbdWBg"><b>Wan 2.1 Gets LoRA Support: The Squish Effect and New Features in Our Local App</b></a><br><a href="https://furkangozukara.com/videos/the-famous-ai-squish-effect-on-your-own-pc-wan-2-1-image-to-video/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Wan 2.1 Gradio App: 1-Click Install, 4 GB VRAM, T2V, I2V & V2V](https://furkangozukara.com/apps/wan-2-1-gradio-app-1-click-install-4-gb-vram-t2v-i2v-v2v/): Wan 2.1 Gradio app for text to video, image to video and video to video that runs with as low as 4 GB VRAM and batch processes whole folders.
+- [Best Local AI Video Model 2026: MiniMax H3 vs LTX-2.5 vs Wan 2.2](https://furkangozukara.com/guides/best-local-ai-video-model-minimax-h3-ltx-2-5-wan-2-2/): One photo, one prompt, three models on our RTX 5090: MiniMax H3, LTX-2.5 and Wan 2.2 times, VRAM and frames, picks by VRAM, free ComfyUI and SwarmUI setup.
+- [Wan 2.2 Local Video Generation Requirements and Setup Guide](https://furkangozukara.com/guides/wan-2-2-local-video-generation-guide/): Wan 2.2 local video generation requirements explained, with VRAM per model, supported GPUs, Windows software and the fastest 1-click SwarmUI and Wan2GP setups.
+- [AI Video Generation and Animation Apps](https://furkangozukara.com/topics/ai-video/): Local and cloud AI video: Wan, FramePack, LTX, Ovi, CogVideoX, MiniMax H3, Henge video studio, talking avatars and lip sync, with 1-click installers and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+- **[Musubi Tuner App: 1-Click LoRA & Fine-Tune Training With 435 Presets](https://www.patreon.com/posts/137551634)**: SECourses Musubi Tuner trains LoRAs and full fine-tunes of Qwen Image, Wan 2.2, FLUX 2, Z Image and LTX 2.3 on Windows or cloud GPUs with 435 ready presets. ([guide](https://furkangozukara.com/apps/musubi-tuner-app-1-click-lora-fine-tune-training-with-435-presets/))
+
+## ❓ Questions and answers
+
+**Where do I get the Wan 2.1 app that uses DiffSynth Studio?**
+
+The one-click installer is in the [Wan 2.1 Gradio app post on Patreon](https://www.patreon.com/posts/123105403), for Windows, RunPod, Massed Compute and SimplePod.
+
+**How much VRAM does the Wan 2.1 app need?**
+
+It runs with as low as 4 GB of VRAM. A card with more memory is faster.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # DiffSynth Studio
 [![PyPI](https://img.shields.io/pypi/v/DiffSynth)](https://pypi.org/project/DiffSynth/)
 [![license](https://img.shields.io/github/license/modelscope/DiffSynth-Studio.svg)](https://github.com/modelscope/DiffSynth-Studio/blob/master/LICENSE)
